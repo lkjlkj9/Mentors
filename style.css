@@ -1,0 +1,129 @@
+@font-face {
+    font-family: "DM Sans";
+    src: url(fonts/DMSans-VariableFont_opsz\,wght.ttf);
+}
+
+
+body {
+    width: 1400px;
+    font-family: "DM Sans";
+    display: flex;
+    flex-wrap: wrap;
+    background-color: #fff;
+    padding: 40px;
+   
+}
+
+header {
+    margin: auto;
+    margin-top: 50px;
+    width: 816px;
+    text-align: center;
+}
+
+
+h1 {
+    font-size: 42px;
+    line-height: 52px;
+    font-weight: 700;
+    letter-spacing: -0.4px;
+    color: rgba(30, 14, 98, 1);
+    margin: 20px 0;
+}
+
+article {
+
+    color: rgba(21, 20, 57, 0.4);
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 500;
+
+}
+
+button {
+    margin-top: 54px;
+    border-radius: 50px;
+    background-color: #ffffff;
+    border: 2px solid rgba(21, 20, 57, 0.1);
+    font-size: 18px;
+    line-height: 26px;
+    font-weight: 600;
+    color: rgba(30, 14, 98, 1);
+    width: 200px;
+    padding: 10px;
+}
+
+
+main {
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+    margin-top: 80px;
+    align-items: center;
+    margin-bottom: 80px;
+    
+}
+
+
+main div {
+    width: 370px;
+    height: 370px;
+    border: 2px solid rgba(21, 20, 57, 0.1);
+    border-radius: 10px;
+    margin:0 16px;
+    text-align: center;
+    
+}
+
+
+.avatar {
+    border-radius: 50%;
+    height: 120px;
+    margin-top: 50px;
+/*  margin-bottom: 10px; */
+
+}
+
+
+main h4 {
+    color: rgba(30, 14, 98, 1);
+    font-size: 22px;
+    line-height: 32px;
+    font-weight: 500;
+    margin-bottom: 10px;
+}
+
+main span {
+    color: rgba(21, 20, 57, 0.4);
+    font-size: 14px;
+    line-height: 26px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    text-transform:uppercase;
+
+}
+
+table {
+    margin-top: 33.5px;
+    border-top: 2px solid rgba(21, 20, 57, 0.1);
+    width: 100%;
+    border-collapse: collapse;
+    overflow: hidden; 
+}
+
+td {
+    border-right: 2px solid rgba(21, 20, 57, 0.1);
+    height: 60.5px;
+    width: 122px;
+    border-collapse: collapse;
+    
+}
+
+td:last-child {
+    border-right: none;
+}
+
+.icons {
+    height: 19px;
+    margin-top: 8px;
+}
